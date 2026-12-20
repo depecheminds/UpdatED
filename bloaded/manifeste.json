@@ -1,0 +1,12 @@
+{
+ "app": "bloaded",
+ "version": "0.8.0",
+ "date": "2026-12-20",
+ "fichier": "bloaded-0.8.0.zip",
+ "taille": 5403385,
+ "sha256": "b9f6c7fe1c6e7cb7b1df06793d2e818791381a819d7e384e8e6f638924a840bc",
+ "notes": {
+  "fr": "BLOADED en français ou en anglais : interrupteur FR/EN façon IIc, jusqu'au programme de l'Apple II\nQuatre looks au choix : Apple II+, IIe, IIc ou IIGS\nMise à jour d'un clic, signée et vérifiée (UpdatED)",
+  "en": "BLOADED in French or English: IIc-style FR/EN switch, down to the Apple II program\nFour looks to choose from: Apple II+, IIe, IIc or IIGS\nOne-click update, signed and checked (UpdatED)"
+ }
+}
