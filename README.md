@@ -1,0 +1,59 @@
+# UpdatED
+
+Les mises à jour, d'un clic et en toute sécurité, des applications de depecheminds :
+**BLOADED**, **ZoomFloppED**, **GreasED**…
+
+Ce dépôt est **public** et ne contient que les versions publiées (un zip par application) et de quoi les vérifier.
+Le code source de chaque application reste dans son propre dépôt, privé.
+
+## Comment ça marche, côté utilisateur
+
+1. Au démarrage, l'application regarde ici s'il existe une version plus récente que la sienne.
+2. Si oui, elle l'annonce (« BLOADED 0.9.0 est disponible ») avec ce qui change.
+3. Un clic : elle télécharge, **vérifie**, remplace ses fichiers et redémarre. Les réglages et les données de l'utilisateur ne sont pas touchés.
+   L'ancienne version est gardée dans le dossier caché `.ancienne-version` de l'application.
+
+## Pourquoi c'est sûr
+
+| Menace | Protection |
+|---|---|
+| Quelqu'un s'intercale sur le réseau (« man in the middle », Wi-Fi public) | Tout passe en **HTTPS**, certificat vérifié ; une adresse `http://` ou une redirection hors HTTPS est refusée. |
+| Le dépôt ou le zip est modifié par un tiers | Chaque manifeste est **signé en Ed25519** avec une clé secrète qui ne quitte jamais l'ordinateur de l'éditeur. L'application ne connaît que la clé publique (`cles/updated.pub`) : un manifeste dont la signature ne correspond pas est refusé. |
+| Un zip remplacé par un autre | Le manifeste signé donne la **taille** et l'empreinte **SHA-256** exactes du zip : la moindre différence et rien n'est installé. |
+| Une vieille version (avec une faille) présentée comme neuve | Refusée : seule une version **plus récente** que celle installée est acceptée. |
+| La version d'une autre application | Refusée : le manifeste signé porte le **nom de l'application**. |
+| Un zip piégé (`../`, chemins absolus, liens) | Refusé avant toute écriture ; le zip est déballé à part, puis les fichiers sont remplacés. |
+
+## Organisation
+
+```
+cles/updated.pub          clé publique (à copier dans chaque application)
+updated.py                le module, un seul fichier sans dépendance (Python 3.9+)
+outils/publier.py         publier une version (signe le manifeste)
+outils/nouvelle_cle.py    créer la paire de clés (fait une fois pour toutes)
+tests/test_updated.py     tests (signature, fichiers modifiés, chemins dangereux…)
+bloaded/                  manifeste.json, manifeste.sig, bloaded-x.y.z.zip
+zoomflopped/              (pas encore de version)
+greased/                  (pas encore de version)
+```
+
+## Brancher une application (ZoomFloppED, GreasED…)
+
+1. Copier `updated.py` dans l'application et y mettre la clé publique de `cles/updated.pub`.
+2. Au démarrage : `UpdatED("zoomflopped", __version__, CLE, dossier_de_l_appli).verifier()` ;
+   si une version est rendue, la proposer, puis `installer(info)` et redémarrer l'application.
+3. Le zip publié contient un dossier de tête (`zoomflopped/…`) avec tous les fichiers de l'application.
+   Les dossiers `python/`, `.ancienne-version/` et `.maj` ne sont jamais remplacés.
+
+Une application en Python l'utilise telle quelle. Pour une application écrite dans un autre langage, le principe est le même :
+lire `<appli>/manifeste.json`, vérifier `manifeste.sig` (Ed25519, en hexadécimal, sur les octets exacts du manifeste) avec la clé publique, puis le SHA-256 du zip.
+
+## Publier une version
+
+```
+python3 outils/publier.py bloaded 0.8.0 bloaded-0.8.0.zip --cle /chemin/updated.cle \
+    --notes-fr "Ce qui change" --notes-en "What's new"
+git add bloaded && git commit -m "BLOADED 0.8.0" && git push
+```
+
+La clé secrète (`updated.cle`) n'est **jamais** dans ce dépôt ni dans aucun autre.
