@@ -20,6 +20,33 @@ sys.path.insert(0, RACINE)
 import updated  # noqa: E402
 
 
+NOMS = {"bloaded": "BLOADED", "zoomflopped": "ZoomFloppED", "greased": "GreasED"}
+DEBUT, FIN = "<!-- telechargements -->", "<!-- /telechargements -->"
+
+
+def table_telechargements():
+    """Le tableau « Télécharger » du README : la dernière version de chaque application."""
+    lignes = ["| Application | Version | Date | Télécharger | SHA-256 |", "|---|---|---|---|---|"]
+    for app in sorted(os.listdir(RACINE)):
+        f = os.path.join(RACINE, app, "manifeste.json")
+        if not os.path.isfile(f):
+            continue
+        m = json.load(open(f, encoding="utf-8"))
+        lien = "https://github.com/%s/raw/%s/%s/%s" % (updated.DEPOT, updated.BRANCHE, app, m["fichier"])
+        lignes.append("| **%s** | %s | %s | [%s](%s) | `%s…` |" % (NOMS.get(app, app), m["version"], m.get("date", ""),
+                                                                   m["fichier"], lien, m["sha256"][:16]))
+    return "\n".join(lignes)
+
+
+def maj_readme():
+    p = os.path.join(RACINE, "README.md")
+    s = open(p, encoding="utf-8").read()
+    if DEBUT in s and FIN in s:
+        avant, reste = s.split(DEBUT, 1)
+        s = avant + DEBUT + "\n" + table_telechargements() + "\n" + FIN + reste.split(FIN, 1)[1]
+        open(p, "w", encoding="utf-8").write(s)
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("app")
@@ -48,6 +75,7 @@ def main():
     open(os.path.join(dossier, "manifeste.json"), "wb").write(brut)
     open(os.path.join(dossier, "manifeste.sig"), "w").write(updated.signer(secret, brut).hex() + "\n")
     assert updated.verifier_signature(bytes.fromhex(publique), brut, bytes.fromhex(open(os.path.join(dossier, "manifeste.sig")).read().strip()))
+    maj_readme()
     print("%s %s publié dans %s (signé, %d octets)" % (a.app, a.version, dossier, len(donnees)))
 
 

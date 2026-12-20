@@ -6,6 +6,19 @@ Les mises à jour, d'un clic et en toute sécurité, des applications de depeche
 Ce dépôt est **public** et ne contient que les versions publiées (un zip par application) et de quoi les vérifier.
 Le code source de chaque application reste dans son propre dépôt, privé.
 
+## Télécharger
+
+La dernière version de chaque application, prête à l'emploi : cliquez sur le zip, dézippez-le, c'est tout.
+Ensuite, les nouvelles versions s'installent d'un clic depuis l'application elle-même.
+
+<!-- telechargements -->
+| Application | Version | Date | Télécharger | SHA-256 |
+|---|---|---|---|---|
+| **BLOADED** | 0.8.1 | 2026-12-20 | [bloaded-0.8.1.zip](https://github.com/depecheminds/UpdatED/raw/main/bloaded/bloaded-0.8.1.zip) | `d41ca381f8778353…` |
+<!-- /telechargements -->
+
+- **BLOADED** : sous Windows, double-cliquez sur `BLOADED.bat` (Python s'installe tout seul la première fois) ; sous macOS et Linux, `./bloaded.sh`.
+
 ## Comment ça marche, côté utilisateur
 
 1. Au démarrage, l'application regarde ici s'il existe une version plus récente que la sienne.
