@@ -15,6 +15,7 @@ Ensuite, les nouvelles versions s'installent d'un clic depuis l'application elle
 | Application | Version | Date | Télécharger | SHA-256 |
 |---|---|---|---|---|
 | **BLOADED** | 0.8.1 | 2026-12-20 | [bloaded-0.8.1.zip](https://github.com/depecheminds/UpdatED/raw/main/bloaded/bloaded-0.8.1.zip) | `d41ca381f8778353…` |
+| **ZoomFloppED** | 1.6.4 | 2026-12-21 | [zoomflopped-1.6.4.zip](https://github.com/depecheminds/UpdatED/raw/main/zoomflopped/zoomflopped-1.6.4.zip) | `b7ebc55ef0b95849…` |
 <!-- /telechargements -->
 
 - **BLOADED** : sous Windows, double-cliquez sur `BLOADED.bat` (Python s'installe tout seul la première fois) ; sous macOS et Linux, `./bloaded.sh`.
