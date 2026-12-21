@@ -1,29 +1,29 @@
 # UpdatED
 
 Les mises à jour, d'un clic et en toute sécurité, des applications de depecheminds :
-**BLOADED**, **ZoomFloppED**, **GreasED**…
+**BloadED**, **ZoomFloppED**, **GreasED**…
 
 Ce dépôt est **public** et ne contient que les versions publiées (un zip par application) et de quoi les vérifier.
 Le code source de chaque application reste dans son propre dépôt, privé.
 
 ## Télécharger
 
-La dernière version de chaque application, prête à l'emploi : cliquez sur le zip, dézippez-le, c'est tout.
+La dernière version de chaque application, prête à l'emploi : un clic dans **Releases** (colonne de droite), ou sur le zip ci-dessous, puis dézippez-le, c'est tout.
 Ensuite, les nouvelles versions s'installent d'un clic depuis l'application elle-même.
 
 <!-- telechargements -->
 | Application | Version | Date | Télécharger | SHA-256 |
 |---|---|---|---|---|
-| **BLOADED** | 0.8.1 | 2026-12-20 | [bloaded-0.8.1.zip](https://github.com/depecheminds/UpdatED/raw/main/bloaded/bloaded-0.8.1.zip) | `d41ca381f8778353…` |
+| **BloadED** | 0.8.1 | 2026-12-20 | [bloaded-0.8.1.zip](https://github.com/depecheminds/UpdatED/raw/main/bloaded/bloaded-0.8.1.zip) | `d41ca381f8778353…` |
 | **ZoomFloppED** | 1.6.4 | 2026-12-21 | [zoomflopped-1.6.4.zip](https://github.com/depecheminds/UpdatED/raw/main/zoomflopped/zoomflopped-1.6.4.zip) | `b7ebc55ef0b95849…` |
 <!-- /telechargements -->
 
-- **BLOADED** : sous Windows, double-cliquez sur `BLOADED.bat` (Python s'installe tout seul la première fois) ; sous macOS et Linux, `./bloaded.sh`.
+- **BloadED** : sous Windows, double-cliquez sur `BLOADED.bat` (Python s'installe tout seul la première fois) ; sous macOS et Linux, `./bloaded.sh`.
 
 ## Comment ça marche, côté utilisateur
 
 1. Au démarrage, l'application regarde ici s'il existe une version plus récente que la sienne.
-2. Si oui, elle l'annonce (« BLOADED 0.9.0 est disponible ») avec ce qui change.
+2. Si oui, elle l'annonce (« BloadED 0.9.0 est disponible ») avec ce qui change.
 3. Un clic : elle télécharge, **vérifie**, remplace ses fichiers et redémarre. Les réglages et les données de l'utilisateur ne sont pas touchés.
    L'ancienne version est gardée dans le dossier caché `.ancienne-version` de l'application.
 
@@ -67,7 +67,7 @@ lire `<appli>/manifeste.json`, vérifier `manifeste.sig` (Ed25519, en hexadécim
 ```
 python3 outils/publier.py bloaded 0.8.0 bloaded-0.8.0.zip --cle /chemin/updated.cle \
     --notes-fr "Ce qui change" --notes-en "What's new"
-git add bloaded && git commit -m "BLOADED 0.8.0" && git push
+git add bloaded && git commit -m "BloadED 0.8.0" && git push
 ```
 
 La clé secrète (`updated.cle`) n'est **jamais** dans ce dépôt ni dans aucun autre.

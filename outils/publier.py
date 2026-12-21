@@ -20,7 +20,7 @@ sys.path.insert(0, RACINE)
 import updated  # noqa: E402
 
 
-NOMS = {"bloaded": "BLOADED", "zoomflopped": "ZoomFloppED", "greased": "GreasED"}
+NOMS = {"bloaded": "BloadED", "zoomflopped": "ZoomFloppED", "greased": "GreasED"}
 DEBUT, FIN = "<!-- telechargements -->", "<!-- /telechargements -->"
 
 
