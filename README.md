@@ -14,7 +14,7 @@ Ensuite, les nouvelles versions s'installent d'un clic depuis l'application elle
 <!-- telechargements -->
 | Application | Version | Date | Télécharger | SHA-256 |
 |---|---|---|---|---|
-| **BloadED** | 0.8.3 | 2026-12-22 | [bloaded-0.8.3.zip](https://github.com/depecheminds/UpdatED/raw/main/bloaded/bloaded-0.8.3.zip) | `3212f0964aecf1d3…` |
+| **BloadED** | 0.8.4 | 2026-12-22 | [bloaded-0.8.4.zip](https://github.com/depecheminds/UpdatED/raw/main/bloaded/bloaded-0.8.4.zip) | `006665f038a3fdcd…` |
 | **ZoomFloppED** | 1.6.4 | 2026-12-21 | [zoomflopped-1.6.4.zip](https://github.com/depecheminds/UpdatED/raw/main/zoomflopped/zoomflopped-1.6.4.zip) | `b7ebc55ef0b95849…` |
 <!-- /telechargements -->
 

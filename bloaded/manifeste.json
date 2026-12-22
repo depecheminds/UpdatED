@@ -1,12 +1,12 @@
 {
  "app": "bloaded",
- "version": "0.8.3",
+ "version": "0.8.4",
  "date": "2026-12-22",
- "fichier": "bloaded-0.8.3.zip",
- "taille": 5409333,
- "sha256": "3212f0964aecf1d3b0faa5107069ab35200cf33f547af235e6fdc6d7d54400dd",
+ "fichier": "bloaded-0.8.4.zip",
+ "taille": 5410204,
+ "sha256": "006665f038a3fdcd9253d18b3d679998ca3489080049d82dda8335e8efcf4262",
  "notes": {
-  "fr": "Signature « (c) Emmanuel D. » au démarrage de l'Apple II seulement\nWindows : BLOADED.bat se lance correctement (fins de ligne corrigées en 0.8.1)\nBloadED en français ou en anglais : interrupteur FR/EN façon IIc, jusqu'au programme de l'Apple II\nQuatre looks au choix : Apple II+, IIe, IIc ou IIGS\nMise à jour d'un clic, signée et vérifiée (UpdatED)",
-  "en": "\"(c) Emmanuel D.\" signature at Apple II startup only\nWindows: BLOADED.bat starts properly (line endings fixed in 0.8.1)\nBloadED in French or English: IIc-style FR/EN switch, down to the Apple II program\nFour looks to choose from: Apple II+, IIe, IIc or IIGS\nOne-click update, signed and checked (UpdatED)"
+  "fr": "BloadED Express rapide sur //c : la carte série passe toute seule à 19 200 bauds (au lieu de 300), envoi en une dizaine de secondes\nBarre de progression sur l'écran de l'Apple II pendant l'envoi\nNuméro de version affiché en haut de la page\n//c français : IN£2 expliqué dans le guide\nPlus d'erreur dans la fenêtre de BloadED au redémarrage",
+  "en": "Fast BloadED Express on //c: the serial port switches itself to 19,200 baud (instead of 300), sent in about ten seconds\nProgress bar on the Apple II screen while sending\nVersion number shown at the top of the page\nFrench //c: IN£2 explained in the guide\nNo more error in the BloadED window on restart"
  }
 }
