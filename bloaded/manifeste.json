@@ -1,12 +1,12 @@
 {
  "app": "bloaded",
- "version": "0.9.2",
+ "version": "0.9.3",
  "date": "2026-12-22",
- "fichier": "bloaded-0.9.2.zip",
- "taille": 3106821,
- "sha256": "54c26c9e5234c98a210a6d5a51c3da2303b3cf2685ef29944a196042643dd754",
+ "fichier": "bloaded-0.9.3.zip",
+ "taille": 3108235,
+ "sha256": "f9a18aa77b45495580f3c7d7411da75e17b52c14874ebff5718938beb7fdf608",
  "notes": {
-  "fr": "L'écriture d'une disquette ne s'arrête plus au milieu sur le //c (le PC n'attendait pas assez pendant que l'Apple écrit)\nPlus d'alerte ni de conseil de vitesse pendant un transfert\nL'écran de l'Apple affiche le même numéro de version que l'application",
-  "en": "Writing a disk no longer stops halfway on the //c (the PC did not wait long enough while the Apple writes)\nNo more speed alert or advice during a transfer\nThe Apple screen shows the same version number as the application"
+  "fr": "Si BloadED est arrêté sur le PC, la page explique comment le relancer et reprend toute seule\nMessages d'erreur en français clair",
+  "en": "If BloadED is stopped on the PC, the page explains how to restart it and resumes by itself\nClear error messages"
  }
 }
