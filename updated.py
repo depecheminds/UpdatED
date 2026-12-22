@@ -220,8 +220,10 @@ class UpdatED:
 
     def verifier(self):
         """La nouvelle version disponible (dict du manifeste), ou None si l'appli est à jour."""
-        brut = _telecharger(self.base + self.app + "/manifeste.json", 256 * 1024)
-        sig = _telecharger(self.base + self.app + "/manifeste.sig", 1024)
+        # ?t=… : contourne le cache du serveur (jusqu'à 5 min) ; la signature garantit le contenu
+        t = "?t=%d" % int(time.time())
+        brut = _telecharger(self.base + self.app + "/manifeste.json" + t, 256 * 1024)
+        sig = _telecharger(self.base + self.app + "/manifeste.sig" + t, 1024)
         m = self.lire_manifeste(brut, sig)
         if version_tuple(m["version"]) <= version_tuple(self.version):
             return None
