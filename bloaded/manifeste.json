@@ -1,12 +1,12 @@
 {
  "app": "bloaded",
- "version": "0.9.3",
+ "version": "0.9.4",
  "date": "2026-12-22",
- "fichier": "bloaded-0.9.3.zip",
- "taille": 3108235,
- "sha256": "f9a18aa77b45495580f3c7d7411da75e17b52c14874ebff5718938beb7fdf608",
+ "fichier": "bloaded-0.9.4.zip",
+ "taille": 3109969,
+ "sha256": "5b97cfc8714e7fce86a6e35b7fd9b03c2843abc051166f705658c8d8ac75f6e5",
  "notes": {
-  "fr": "Si BloadED est arrêté sur le PC, la page explique comment le relancer et reprend toute seule\nMessages d'erreur en français clair",
-  "en": "If BloadED is stopped on the PC, the page explains how to restart it and resumes by itself\nClear error messages"
+  "fr": "Les disques DOS 3.3 rangés en ordre ProDOS (.po) sont écrits correctement : ils démarrent\nChaque bloc écrit est relu et comparé : un bloc raté est refait ou signalé\nLe bouton « Installer et redémarrer » apparaît après « Vérifier maintenant »",
+  "en": "DOS 3.3 disks stored in ProDOS order (.po) are written correctly: they boot\nEvery written block is read back and compared: a bad block is redone or reported\nThe \"Install and restart\" button appears after \"Check now\""
  }
 }
