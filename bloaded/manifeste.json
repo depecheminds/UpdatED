@@ -1,12 +1,12 @@
 {
  "app": "bloaded",
- "version": "0.8.6",
+ "version": "0.8.7",
  "date": "2026-12-22",
- "fichier": "bloaded-0.8.6.zip",
- "taille": 5417798,
- "sha256": "96e82c4127bf1fb1ac4ca10e91abdfe88c935ea175d58746a04ea31b684a4930",
+ "fichier": "bloaded-0.8.7.zip",
+ "taille": 5417841,
+ "sha256": "db6190b095671c6e17769b4c6f26e0fd4e1cd59ecae164510a18f0283b6d925b",
  "notes": {
-  "fr": "R : le contenu du PC s'affiche, on choisit avec les flèches et Retour, dossiers compris\n« * DISQUETTE BLOADED * » en tête de liste : la disquette BloadED en un seul choix\nLe dossier du PC est affiché en haut des listes et au menu de l'Apple\nVitesse automatique : 19 200 bauds sur le IIc et les cartes série, sans réglage\nLe modèle de l'Apple (IIc...) arrive toujours au PC ; catalogue en français",
-  "en": "R: the PC folder is listed, choose with the arrows and Return, folders included\n\"* BLOADED DISK *\" at the top of the list: the BloadED disk in a single choice\nThe PC folder is shown at the top of the lists and on the Apple menu\nAutomatic speed: 19,200 baud on the IIc and serial cards, nothing to set\nThe Apple model (IIc...) always reaches the PC; catalog in French or English"
+  "fr": "La disquette BloadED faite avec R est toujours celle de la version installée (une ancienne copie restait parfois)",
+  "en": "The BloadED disk made with R is always the one of the installed version (an old copy sometimes stayed)"
  }
 }
