@@ -1,12 +1,12 @@
 {
  "app": "bloaded",
- "version": "0.9.5",
+ "version": "0.10.0",
  "date": "2026-12-22",
- "fichier": "bloaded-0.9.5.zip",
- "taille": 3111337,
- "sha256": "7bc5bc9c4cb72b07c5a691683eb0cbc97ae1661ac94a8e1d71a2ac8e9f568ab4",
+ "fichier": "bloaded-0.10.0.zip",
+ "taille": 3213125,
+ "sha256": "5a5ce7baf1d2f1e72fea8cc498ae647e3a94c8e303b2598cca48eaf13a805923",
  "notes": {
-  "fr": "Démarré sur la disquette BloadED, l'Apple ne se fige plus dans la liste des volumes quand un lecteur est vide ou contient un disque DOS 3.3\nAprès un redémarrage de l'Apple II, plus besoin de relancer BloadED sur le PC",
-  "en": "Booted from the BloadED disk, the Apple no longer freezes in the volume list when a drive is empty or holds a DOS 3.3 disk\nAfter restarting the Apple II, no need to restart BloadED on the PC"
+  "fr": "Disquettes écrites et lues piste par piste : environ 3 fois plus rapide\nUne image trop grande pour le disque choisi est refusée avant d'écrire ; la disquette BloadED prend seule le bon format\nArrêter une copie : touche Échap de l'Apple, ou bouton « Arrêter la copie » de la page\nDémarrage par le câble plus court sur le //c\nNouvelle page et ses ambiances ; plus de fenêtre noire (pour arrêter : Réglages, Quitter BloadED)\nSécurité renforcée (accès depuis l'iPhone par le QR code)",
+  "en": "Disks are written and read a whole track at a time: about 3 times faster\nAn image too big for the chosen disk is refused before writing; the BloadED disk picks the right format by itself\nStop a copy: Esc key on the Apple, or the \"Stop the copy\" button on the page\nShorter cable boot on the //c\nNew page and its looks; no more black window (to stop: Settings, Quit BloadED)\nStronger security (iPhone access through the QR code)"
  }
 }
