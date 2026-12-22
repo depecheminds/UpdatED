@@ -1,12 +1,12 @@
 {
  "app": "bloaded",
- "version": "0.8.4",
+ "version": "0.8.5",
  "date": "2026-12-22",
- "fichier": "bloaded-0.8.4.zip",
- "taille": 5410204,
- "sha256": "006665f038a3fdcd9253d18b3d679998ca3489080049d82dda8335e8efcf4262",
+ "fichier": "bloaded-0.8.5.zip",
+ "taille": 5412402,
+ "sha256": "b9e583a56b13481b14c124170f7a08e62b7772be90d3fe49d5e5a7ecf8d1cbb5",
  "notes": {
-  "fr": "BloadED Express rapide sur //c : la carte série passe toute seule à 19 200 bauds (au lieu de 300), envoi en une dizaine de secondes\nBarre de progression sur l'écran de l'Apple II pendant l'envoi\nNuméro de version affiché en haut de la page\n//c français : IN£2 expliqué dans le guide\nPlus d'erreur dans la fenêtre de BloadED au redémarrage",
-  "en": "Fast BloadED Express on //c: the serial port switches itself to 19,200 baud (instead of 300), sent in about ten seconds\nProgress bar on the Apple II screen while sending\nVersion number shown at the top of the page\nFrench //c: IN£2 explained in the guide\nNo more error in the BloadED window on restart"
+  "fr": "//c : BloadED Express ne perd plus le //c après « PR£2 » (plus de changement de vitesse risqué à 300 bauds)\nLe modèle de l'Apple (II, II+, IIe, IIc, IIGS) est reconnu et affiché, avec le look assorti\nLes mises à jour sont vues plus vite (toutes les 30 min et à l'ouverture de la page)\nNuméro de version cliquable en haut de la page",
+  "en": "//c: BloadED Express no longer loses the //c after \"PR#2\" (no risky speed change at 300 baud)\nThe Apple model (II, II+, IIe, IIc, IIGS) is recognized and shown, with the matching look\nUpdates are seen sooner (every 30 min and when the page opens)\nClickable version number at the top of the page"
  }
 }
