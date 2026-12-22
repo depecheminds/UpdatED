@@ -1,12 +1,12 @@
 {
  "app": "bloaded",
- "version": "0.9.4",
+ "version": "0.9.5",
  "date": "2026-12-22",
- "fichier": "bloaded-0.9.4.zip",
- "taille": 3109969,
- "sha256": "5b97cfc8714e7fce86a6e35b7fd9b03c2843abc051166f705658c8d8ac75f6e5",
+ "fichier": "bloaded-0.9.5.zip",
+ "taille": 3111337,
+ "sha256": "7bc5bc9c4cb72b07c5a691683eb0cbc97ae1661ac94a8e1d71a2ac8e9f568ab4",
  "notes": {
-  "fr": "Les disques DOS 3.3 rangés en ordre ProDOS (.po) sont écrits correctement : ils démarrent\nChaque bloc écrit est relu et comparé : un bloc raté est refait ou signalé\nLe bouton « Installer et redémarrer » apparaît après « Vérifier maintenant »",
-  "en": "DOS 3.3 disks stored in ProDOS order (.po) are written correctly: they boot\nEvery written block is read back and compared: a bad block is redone or reported\nThe \"Install and restart\" button appears after \"Check now\""
+  "fr": "Démarré sur la disquette BloadED, l'Apple ne se fige plus dans la liste des volumes quand un lecteur est vide ou contient un disque DOS 3.3\nAprès un redémarrage de l'Apple II, plus besoin de relancer BloadED sur le PC",
+  "en": "Booted from the BloadED disk, the Apple no longer freezes in the volume list when a drive is empty or holds a DOS 3.3 disk\nAfter restarting the Apple II, no need to restart BloadED on the PC"
  }
 }
