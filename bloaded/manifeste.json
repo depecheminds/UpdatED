@@ -1,12 +1,12 @@
 {
  "app": "bloaded",
- "version": "0.8.5",
+ "version": "0.8.6",
  "date": "2026-12-22",
- "fichier": "bloaded-0.8.5.zip",
- "taille": 5412402,
- "sha256": "b9e583a56b13481b14c124170f7a08e62b7772be90d3fe49d5e5a7ecf8d1cbb5",
+ "fichier": "bloaded-0.8.6.zip",
+ "taille": 5417798,
+ "sha256": "96e82c4127bf1fb1ac4ca10e91abdfe88c935ea175d58746a04ea31b684a4930",
  "notes": {
-  "fr": "//c : BloadED Express ne perd plus le //c après « PR£2 » (plus de changement de vitesse risqué à 300 bauds)\nLe modèle de l'Apple (II, II+, IIe, IIc, IIGS) est reconnu et affiché, avec le look assorti\nLes mises à jour sont vues plus vite (toutes les 30 min et à l'ouverture de la page)\nNuméro de version cliquable en haut de la page",
-  "en": "//c: BloadED Express no longer loses the //c after \"PR#2\" (no risky speed change at 300 baud)\nThe Apple model (II, II+, IIe, IIc, IIGS) is recognized and shown, with the matching look\nUpdates are seen sooner (every 30 min and when the page opens)\nClickable version number at the top of the page"
+  "fr": "R : le contenu du PC s'affiche, on choisit avec les flèches et Retour, dossiers compris\n« * DISQUETTE BLOADED * » en tête de liste : la disquette BloadED en un seul choix\nLe dossier du PC est affiché en haut des listes et au menu de l'Apple\nVitesse automatique : 19 200 bauds sur le IIc et les cartes série, sans réglage\nLe modèle de l'Apple (IIc...) arrive toujours au PC ; catalogue en français",
+  "en": "R: the PC folder is listed, choose with the arrows and Return, folders included\n\"* BLOADED DISK *\" at the top of the list: the BloadED disk in a single choice\nThe PC folder is shown at the top of the lists and on the Apple menu\nAutomatic speed: 19,200 baud on the IIc and serial cards, nothing to set\nThe Apple model (IIc...) always reaches the PC; catalog in French or English"
  }
 }
