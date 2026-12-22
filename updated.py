@@ -184,9 +184,9 @@ def _telecharger(url, taille_max=TAILLE_MAX, delai=20):
                 morceaux.append(b)
             return b"".join(morceaux)
     except ssl.SSLError as e:
-        raise ErreurMaj("Connexion non sûre refusée (certificat) : %s" % e)
+        raise ErreurMaj("Connexion non sûre refusée : le certificat du serveur des mises à jour n'est pas valable.") from e
     except OSError as e:
-        raise ErreurMaj("Pas de connexion au serveur des mises à jour : %s" % getattr(e, "reason", e))
+        raise ErreurMaj("Pas de connexion au serveur des mises à jour. Ce PC est-il relié à Internet ?") from e
 
 
 # ====================================================================== l'outil
