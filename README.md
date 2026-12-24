@@ -18,6 +18,19 @@ Ensuite, les nouvelles versions s'installent d'un clic depuis l'application elle
 | **ZoomFloppED** | 1.6.4 | 2026-12-21 | [zoomflopped-1.6.4.zip](https://github.com/depecheminds/UpdatED/raw/main/zoomflopped/zoomflopped-1.6.4.zip) | `b7ebc55ef0b95849…` |
 <!-- /telechargements -->
 
+## BloadED en bref
+
+Le remplaçant français d'ADTPro : un câble série entre un Apple II (II, II+, IIe, IIc, IIc+, IIGS) et un PC ou un Mac,
+le PC fait le travail et l'iPhone ou l'iPad sert de télécommande.
+
+- **Démarrer sans disquette** : sur l'Apple, `IN#2` (ou `IN£2` sur un clavier français) puis Retour. Le PC envoie BloadED par le câble, rien d'autre à taper.
+- **Sur l'Apple, une touche par service**, menus en français ou en anglais, listes à choisir avec les flèches :
+  **E** envoyer un disque au PC (Retour : la disquette suivante), **R** écrire une image sur un disque (disquette neuve formatée au passage),
+  **W** copier un original protégé en `.woz`, **M** mettre à jour une sauvegarde de disque dur, **S** relire les blocs abîmés,
+  **L** lancer un programme du PC, **T** tester la liaison, **A** régler la vitesse et l'alignement d'un lecteur 5,25".
+- **Rapide** : une piste entière par tour de disquette, 115 200 bauds essayés tout seuls ; une copie coupée reprend où elle s'était arrêtée.
+- **Sur le PC** : une page web pas à pas, l'aide à chaque écran, le diagnostic des pannes de câble ou de lecteur, « Ma collection » (recherche, doublons, disquettes à refaire), quatre looks (II+, IIe, IIc, IIGS).
+
 - **BloadED** : sous Windows, double-cliquez sur `BLOADED.bat` (Python s'installe tout seul la première fois) ; sous macOS et Linux, `./bloaded.sh`.
 
 ## Comment ça marche, côté utilisateur
