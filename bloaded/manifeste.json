@@ -1,12 +1,12 @@
 {
  "app": "bloaded",
- "version": "0.10.0",
- "date": "2026-12-22",
- "fichier": "bloaded-0.10.0.zip",
- "taille": 3317191,
- "sha256": "56106687142124fbeceffdd9da4511fd6697a914a7e5f8268ca4f690b460dc58",
+ "version": "0.11.0",
+ "date": "2026-12-24",
+ "fichier": "bloaded-0.11.0.zip",
+ "taille": 3422193,
+ "sha256": "904a8396ede60b04ded41f07fd547c950a2e309158c22f4020dcbd1afc420574",
  "notes": {
-  "fr": "Disquettes écrites et lues piste par piste : environ 3 fois plus rapide\nUne image trop grande pour le disque choisi est refusée avant d'écrire ; la disquette BloadED prend seule le bon format\nArrêter une copie : touche Échap de l'Apple, ou bouton « Arrêter la copie » de la page\nDémarrage par le câble plus court sur le //c\nNouvelle page et ses ambiances ; plus de fenêtre noire (pour arrêter : Réglages, Quitter BloadED)\nSécurité renforcée (accès depuis l'iPhone par le QR code)",
-  "en": "Disks are written and read a whole track at a time: about 3 times faster\nAn image too big for the chosen disk is refused before writing; the BloadED disk picks the right format by itself\nStop a copy: Esc key on the Apple, or the \"Stop the copy\" button on the page\nShorter cable boot on the //c\nNew page and its looks; no more black window (to stop: Settings, Quit BloadED)\nStronger security (iPhone access through the QR code)"
+  "fr": "La liaison essaie seule 115 200 bauds (six fois plus vite) et revient à 19 200 si votre Apple ne les tient pas\nRelecture des disquettes plus rapide\nUne copie coupée (câble, Ctrl-Reset) reprend là où elle s'était arrêtée\nToute une pile de disquettes : après E, Retour sauve la suivante sans rien taper\nMa collection : retrouver un programme, les doublons et les disquettes à refaire",
+  "en": "The link tries 115,200 baud by itself (six times faster) and falls back to 19,200 if your Apple can't keep up\nFaster disk read-back\nAn interrupted copy (cable, Ctrl-Reset) resumes where it stopped\nA whole stack of disks: after E, Return saves the next one with nothing to type\nMy collection: find a program, duplicates and disks to redo"
  }
 }
