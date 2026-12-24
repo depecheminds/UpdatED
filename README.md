@@ -22,7 +22,7 @@ Ensuite, les nouvelles versions s'installent d'un clic depuis l'application elle
 
 ## BloadED en bref
 
-Le remplaçant français d'ADTPro : un câble série entre un Apple II (II, II+, IIe, IIc, IIc+, IIGS) et un PC ou un Mac,
+Les transferts de disques Apple II, en français : un câble série entre un Apple II (II, II+, IIe, IIc, IIc+, IIGS) et un PC ou un Mac,
 le PC fait le travail et l'iPhone ou l'iPad sert de télécommande.
 
 - **Démarrer sans disquette** : sur l'Apple, `IN#2` (ou `IN£2` sur un clavier français) puis Retour. Le PC envoie BloadED par le câble, rien d'autre à taper.
