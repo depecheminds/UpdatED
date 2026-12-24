@@ -1,12 +1,12 @@
 {
  "app": "bloaded",
- "version": "0.12.0",
+ "version": "0.13.0",
  "date": "2026-12-24",
- "fichier": "bloaded-0.12.0.zip",
- "taille": 3426803,
- "sha256": "561fb1d941830739a21366a1052e03c93c8e7f4ad4a07c9473016ebce2f16ef5",
+ "fichier": "bloaded-0.13.0.zip",
+ "taille": 3476099,
+ "sha256": "8c48978c0a78324efcb2d2ac116301874a8358206aa13deda5a5a40b39dfe7dc",
  "notes": {
-  "fr": "Nouveau : touche W, copie d'un original protégé en fichier .woz (lu piste par piste, rien à taper)\nRetour après W : l'original suivant",
-  "en": "New: W key, copies a protected original to a .woz file (read track by track, nothing to type)\nReturn after W: the next original"
+  "fr": "Nouveau : R refait la disquette d'un .woz, bit pour bit, protection comprise (WOZ 1 et 2)\nMa collection lit les .woz : recherche des programmes, doublons\nPages GitHub et captures de l'Apple à jour",
+  "en": "New: R remakes a floppy from a .woz, bit for bit, protection included (WOZ 1 and 2)\nMy collection reads .woz files: program search, duplicates\nGitHub pages and Apple screenshots updated"
  }
 }
