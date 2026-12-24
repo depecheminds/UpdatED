@@ -1,12 +1,12 @@
 {
  "app": "bloaded",
- "version": "0.11.0",
+ "version": "0.12.0",
  "date": "2026-12-24",
- "fichier": "bloaded-0.11.0.zip",
- "taille": 3422193,
- "sha256": "904a8396ede60b04ded41f07fd547c950a2e309158c22f4020dcbd1afc420574",
+ "fichier": "bloaded-0.12.0.zip",
+ "taille": 3426803,
+ "sha256": "561fb1d941830739a21366a1052e03c93c8e7f4ad4a07c9473016ebce2f16ef5",
  "notes": {
-  "fr": "La liaison essaie seule 115 200 bauds (six fois plus vite) et revient à 19 200 si votre Apple ne les tient pas\nRelecture des disquettes plus rapide\nUne copie coupée (câble, Ctrl-Reset) reprend là où elle s'était arrêtée\nToute une pile de disquettes : après E, Retour sauve la suivante sans rien taper\nMa collection : retrouver un programme, les doublons et les disquettes à refaire",
-  "en": "The link tries 115,200 baud by itself (six times faster) and falls back to 19,200 if your Apple can't keep up\nFaster disk read-back\nAn interrupted copy (cable, Ctrl-Reset) resumes where it stopped\nA whole stack of disks: after E, Return saves the next one with nothing to type\nMy collection: find a program, duplicates and disks to redo"
+  "fr": "Nouveau : touche W, copie d'un original protégé en fichier .woz (lu piste par piste, rien à taper)\nRetour après W : l'original suivant",
+  "en": "New: W key, copies a protected original to a .woz file (read track by track, nothing to type)\nReturn after W: the next original"
  }
 }
