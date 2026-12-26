@@ -1,12 +1,12 @@
 {
  "app": "zoomflopped",
- "version": "1.6.4",
- "date": "2026-12-21",
- "fichier": "zoomflopped-1.6.4.zip",
- "taille": 216008,
- "sha256": "b7ebc55ef0b958493faa1f4631a3519a0776f1d23eb4adddb0ab9a07352c2950",
+ "version": "1.8.0",
+ "date": "2026-12-26",
+ "fichier": "zoomflopped-1.8.0.zip",
+ "taille": 263633,
+ "sha256": "b7fb20b4f1a328f6c83f6636c8c9f7ec3943c4f5b97f3adbf84edb859c242538",
  "notes": {
-  "fr": "Renommer un fichier directement sur la disquette : double-clic ou F2 sur son nom dans l'onglet Fichiers, ou clic droit > Renommer. Suppression de fichiers corrigée : le nom est renvoyé au lecteur avec sa casse exacte, l'appli lit le nombre de fichiers effacés et relit le répertoire. Nouvelle aide sur le câble parallèle (XP1541) dans la section NIB et le menu Aide.",
-  "en": "Rename a file directly on the disk: double-click or press F2 on its name in the Files tab, or right-click > Rename. Fixed file deletion: the name is sent back to the drive with its exact case, the app checks how many files were scratched and rereads the directory. New help on the parallel cable (XP1541) in the NIB section and the Help menu."
+  "fr": "1.8.0 : modifier, ranger et comparer les images, D71 et D81, lancement dans VICE, étiquettes, récupération, dépannage et bouton de mise à jour",
+  "en": "Edit, arrange and compare images, D71 and D81, run in VICE, printable labels, damaged disk recovery, troubleshooting, update button"
  }
 }
