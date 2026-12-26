@@ -1,0 +1,12 @@
+{
+ "app": "greased",
+ "version": "0.25.0",
+ "date": "2026-12-26",
+ "fichier": "greased-0.25.0.zip",
+ "taille": 25712920,
+ "sha256": "68bb64bb9f7ac468794f03719edb1d27c07e67e8c4264307c223207fd69fe97f",
+ "notes": {
+  "fr": "Images .2mg (Apple II, IIGS) écrites directement\nBarre de gauche rangée par objet, page Lecteurs\nDouble vitesse des lecteurs 5¼ HD vérifiée et réglée toute seule\nDisquettes Apple II 40 pistes : double pas gardé, outil « Le lecteur écrit-il ? »\nÉtiquettes des lecteurs, mode « Original du commerce », disquettes de test Apple II et C64\nMise à jour d'un clic, signée et vérifiée (UpdatED)",
+  "en": "Direct writing of .2mg images (Apple II, IIGS)\nLeft bar organised by object, Drives page\nDual speed of 5¼ HD drives checked and set automatically\nApple II 40-track disks: double step kept, “Does the drive write?” tool\nDrive labels, “Commercial original” mode, Apple II and C64 test disks\nOne-click update, signed and checked (UpdatED)"
+ }
+}
